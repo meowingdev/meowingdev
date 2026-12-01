@@ -52,6 +52,7 @@ i'm building a server management tool. here's what i'm planning:
 <p>
   <img src="https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java — currently learning" />
   <img src="https://img.shields.io/badge/Kotlin-161b22?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin — currently learning" />
+  <img src="https://img.shields.io/badge/Kotlin-161b22?style=for-the-badge&logo=golang&logoColor=7F52FF" alt="Go — currently learning" />
 </p>
 
 ### know the basics
