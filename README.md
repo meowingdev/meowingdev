@@ -50,7 +50,7 @@ A modular developer toolkit designed to simplify development and eliminate repet
   <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=00A2FF" alt="Python" />
   <img src="https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
   <img src="https://img.shields.io/badge/Kotlin-161b22?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Kotlin-161b22?style=for-the-badge&logo=docker&logoColor=7F52FF" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kotlin-161b22?style=for-the-badge&logo=docker" alt="Docker" />
   <img src="https://img.shields.io/badge/C%2B%2B-161b22?style=for-the-badge&logo=cplusplus&logoColor=659AD2" alt="C++ — basic knowledge" />
 
 </p>
