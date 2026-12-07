@@ -30,7 +30,7 @@ i'm building a server management tool. here's what i'm planning:
 
   
 **raku.ac**
-**[raku.ac](https://raku.ac) Forensic Cheat Scanner
+**[raku.ac](https://raku.ac) Forensic Cheat Scanner**
 
 **[FTHRClips](https://fthrclips.com) for macOS**
 
