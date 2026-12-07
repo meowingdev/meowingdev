@@ -28,8 +28,6 @@ i'm building a server management tool. here's what i'm planning:
 - manage firewall rules
 - more server admin tools along the way
 
-  
-**raku.ac**
 **[raku.ac](https://raku.ac) Forensic Cheat Scanner**
 
 **[FTHRClips](https://fthrclips.com) for macOS**
