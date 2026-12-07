@@ -29,9 +29,8 @@ i'm building a server management tool. here's what i'm planning:
 - more server admin tools along the way
 
   
-**Raku**
-
-A modular developer toolkit designed to simplify development and eliminate repetitive boilerplate.
+**raku.ac**
+**[raku.ac](https://raku.ac) Forensic Cheat Scanner
 
 **[FTHRClips](https://fthrclips.com) for macOS**
 
